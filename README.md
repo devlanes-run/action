@@ -10,7 +10,7 @@
 
 <p align="center" title="devlanes">
   <a href="https://devlanes.run" target="_blank" rel="noopener noreferrer">
-    <img src="https://devlanes.run/assets/banner.png" alt="devlanes: Sandboxes for your agents. localhost for you." />
+    <img src="https://devlanes.run/assets/banner.png" alt="devlanes: Run your stack anywhere. Open it on localhost." />
   </a>
 </p>
 
@@ -32,7 +32,7 @@
 
 <br />
 
-Runs a project's [devlanes](https://devlanes.run) lane in GitHub Actions: its containers, setup, tasks and services, with the same `devlanes.yaml` you use on your machine. The action installs devlanes, starts the lane and waits until every service is ready, and gives later steps the lane's URLs. At the end of the job it stops everything and uploads the logs if something failed.
+Runs a project's [devlanes](https://devlanes.run/) lane in GitHub Actions: its containers, setup, tasks and services, with the same `devlanes.yaml` you use on your machine. The action installs devlanes, starts the lane and waits until every service is ready, and gives later steps the lane's URLs. At the end of the job it stops everything and uploads the logs if something failed.
 
 <br />
 
