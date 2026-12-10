@@ -28,10 +28,10 @@
   },
   "devDependencies": {
     "@arthurfiorette/biomejs-config": "^2.0.1",
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@rslib/core": "^1.0.4",
     "@types/node": "^24.19.4",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "typescript": "^7.0.2"
   },
   "packageManager": "pnpm@12.6.0",
